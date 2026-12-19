@@ -2,6 +2,10 @@
 
 让 agent 少踩坑、会协作、能发布。
 
+**安装（经验卡插件）**
+- CLI：dsh plugin --profile web add dsh-procedures
+- 或 DSH 桌面 → 插件管理里搜 dsh-procedures
+
 ## 经验卡（最常用）
 
 **dsh-procedures** — 踩过的坑变成卡片，报错时只注入一行提示，命中后再读那张卡；卡不常驻上下文。单次命中实测省约 86.5% token。
